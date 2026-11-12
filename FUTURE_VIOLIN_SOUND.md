@@ -34,3 +34,5 @@ sampler ceiling is truly hit.
 test is wanted before booking the recording afternoon.
 
 Mnemonic: **Swap → Split → Self → Studio.** Effort rises left to right; so does the ceiling.
+
+See also FUTURE_AUDIO_MODE.md — toggle to the existing human play-along tracks (2026-11-05).
