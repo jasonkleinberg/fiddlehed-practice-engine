@@ -18,7 +18,7 @@
   // ---- Config -------------------------------------------------------------
   // Version: bump on EVERY user-visible change and tell Jason the number in
   // chat — it's how he verifies a hard-refresh actually took.
-  const APP_VERSION = "1.44"; // v1.44: "Send Jason feedback" mailto in the app (subject "Practice Engine"; body pre-filled with tune, version, device). v1.43: v1.43: "Demo" toggle opens Jason's Vimeo demo in place (lazy-loaded; pauses playback). v1.42: v1.42: count-in is TWO bars (Jason: one bar "sneaks up on you", esp. waltzes, jigs, pickups), accent on each bar's 1. v1.41: count-in (one bar of clicks, pickup-aware; 4 in 4/4, 3 in waltzes, 2 in jigs) + removed "three layers" footer text. Prev 1.40: // single-tune mode for lesson pages (?solo=1&tune=<slug>, optional &full=<fiddlehed.com URL>) + iPhone/iPad "turn off Silent Mode" banner (as in MetroDrone)
+  const APP_VERSION = "1.45"; // v1.45: spacebar play/pause works after using the tune dropdown or any slider (was ignored while they held focus). v1.44: "Send Jason feedback" mailto in the app (subject "Practice Engine"; body pre-filled with tune, version, device). v1.43: v1.43: "Demo" toggle opens Jason's Vimeo demo in place (lazy-loaded; pauses playback). v1.42: v1.42: count-in is TWO bars (Jason: one bar "sneaks up on you", esp. waltzes, jigs, pickups), accent on each bar's 1. v1.41: count-in (one bar of clicks, pickup-aware; 4 in 4/4, 3 in waltzes, 2 in jigs) + removed "three layers" footer text. Prev 1.40: // single-tune mode for lesson pages (?solo=1&tune=<slug>, optional &full=<fiddlehed.com URL>) + iPhone/iPad "turn off Silent Mode" banner (as in MetroDrone)
   // CACHE-BUSTER (v1.9): tune XMLs and index.json load via fetch(), which
   // Safari caches independently of the page — a hard-refresh renews the app
   // but can keep serving STALE TUNE FILES (bit Jason on 7/15: fixed
@@ -2149,6 +2149,7 @@
     els.tuneSelect.addEventListener("change", () => {
       const rec = engine.tunes.find((t) => t.slug === els.tuneSelect.value);
       if (rec && rec !== engine.current) loadTune(rec);
+      els.tuneSelect.blur();   // v1.45: hand the spacebar back to play/pause
     });
     els.tuneSearch.addEventListener("input", renderSearchResults);
     els.tuneSearch.addEventListener("keydown", (e) => {
@@ -2161,13 +2162,28 @@
       }
     });
 
-    // Spacebar = play/pause (ignored while typing in a control).
+    // Spacebar = play/pause. v1.45 fix: only skip it while TYPING (search
+    // box). Before, it also bailed whenever a slider or the tune dropdown
+    // had focus -- and both keep focus after you use them, so after picking
+    // a tune from the dropdown or nudging tempo, space silently did nothing
+    // (student report, Win11/Chrome, Nov 2026).
+    const isTyping = (el) => {
+      if (!el) return false;
+      if (el.isContentEditable || el.tagName === "TEXTAREA") return true;
+      if (el.tagName !== "INPUT") return false;
+      return !["range", "button", "checkbox", "radio", "submit"].includes(
+        (el.type || "").toLowerCase());
+    };
     document.addEventListener("keydown", (e) => {
-      if (e.code !== "Space") return;
-      if (["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement.tagName))
-        return;
-      e.preventDefault();
+      if (e.code !== "Space" || isTyping(document.activeElement)) return;
+      e.preventDefault();          // no page scroll, no dropdown pop-open
+      if (e.repeat) return;        // holding space shouldn't machine-gun it
       (Tone.Transport.state === "started" ? els.pause : els.play).click();
+    });
+    // A focused button fires its own click on space KEYUP; swallow it so
+    // space never toggles count-in/organ/demo instead of play/pause.
+    document.addEventListener("keyup", (e) => {
+      if (e.code === "Space" && !isTyping(document.activeElement)) e.preventDefault();
     });
 
     Tone.Transport.bpm.value = parseInt(els.tempo.value, 10);
