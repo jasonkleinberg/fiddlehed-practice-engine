@@ -128,7 +128,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note default-x="93" default-y="-40">
+   <harmony><root><root-step>E</root-step></root><kind>minor</kind><staff>1</staff></harmony><note default-x="93" default-y="-40">
     <rest />
     <duration>128</duration>
     <instrument id="P1-I1" />
@@ -203,7 +203,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="236" default-y="-35">
+   <harmony><root><root-step>A</root-step></root><kind text="m6">minor-sixth</kind><staff>1</staff></harmony><note color="#000000" default-x="236" default-y="-35">
     <pitch>
      <step>F</step>
      <alter>1</alter>
@@ -226,7 +226,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="15" default-y="-45">
+   <harmony><root><root-step>A</root-step></root><kind text="°7">diminished</kind><staff>1</staff></harmony><note color="#000000" default-x="15" default-y="-45">
     <pitch>
      <step>D</step>
      <alter>1</alter>
@@ -247,7 +247,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="52" default-y="-40">
+   <harmony><root><root-step>B</root-step><root-alter>-1</root-alter></root><kind text="°7">diminished</kind><staff>1</staff></harmony><note color="#000000" default-x="52" default-y="-40">
     <pitch>
      <step>E</step>
      <octave>5</octave>
@@ -266,7 +266,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="89" default-y="-42">
+   <harmony><root><root-step>B</root-step></root><kind text="°7">diminished</kind><staff>1</staff></harmony><note color="#000000" default-x="89" default-y="-42">
     <pitch>
      <step>D</step>
      <octave>5</octave>
@@ -315,7 +315,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="15" default-y="-49">
+   <harmony><root><root-step>B</root-step><root-alter>-1</root-alter></root><kind text="°7">diminished</kind><staff>1</staff></harmony><note color="#000000" default-x="15" default-y="-49">
     <pitch>
      <step>C</step>
      <alter>1</alter>
@@ -364,7 +364,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="105" default-y="-49">
+   <harmony><root><root-step>A</root-step></root><kind text="°7">diminished</kind><staff>1</staff></harmony><note color="#000000" default-x="105" default-y="-49">
     <pitch>
      <step>C</step>
      <octave>5</octave>
@@ -413,7 +413,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="15" default-y="-52">
+   <harmony><root><root-step>E</root-step></root><kind>minor</kind><staff>1</staff></harmony><note color="#000000" default-x="15" default-y="-52">
     <pitch>
      <step>B</step>
      <octave>4</octave>
@@ -453,7 +453,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="68" default-y="-52">
+   <harmony><root><root-step>A</root-step></root><kind text="m6">minor-sixth</kind><staff>1</staff></harmony><note color="#000000" default-x="68" default-y="-52">
     <pitch>
      <step>C</step>
      <octave>5</octave>
@@ -493,7 +493,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="121" default-y="-55">
+   <harmony><root><root-step>E</root-step></root><kind>minor</kind><staff>1</staff></harmony><note color="#000000" default-x="121" default-y="-55">
     <pitch>
      <step>B</step>
      <octave>4</octave>
@@ -516,7 +516,7 @@
   </measure>
   
   <measure number="5" width="195">
-   <note default-x="15" default-y="-40">
+   <harmony><root><root-step>C</root-step></root><kind text="7">dominant</kind><staff>1</staff></harmony><note default-x="15" default-y="-40">
     <rest />
     <duration>128</duration>
     <instrument id="P1-I1" />
@@ -579,7 +579,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="121" default-y="5">
+   <harmony><root><root-step>A</root-step></root><kind text="m7">minor-seventh</kind><staff>1</staff></harmony><note color="#000000" default-x="121" default-y="5">
     <pitch>
      <step>G</step>
      <octave>4</octave>
@@ -598,7 +598,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="158">
+   <harmony><root><root-step>D</root-step><root-alter>1</root-alter></root><kind text="°7">diminished</kind><staff>1</staff></harmony><note color="#000000" default-x="158">
     <pitch>
      <step>F</step>
      <alter>1</alter>
@@ -633,7 +633,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="75" default-y="-50">
+   <harmony><root><root-step>D</root-step></root><kind text="7">dominant</kind><staff>1</staff></harmony><note color="#000000" default-x="75" default-y="-50">
     <pitch>
      <step>C</step>
      <octave>5</octave>
@@ -652,7 +652,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="113" default-y="-55">
+   <harmony><root><root-step>E</root-step></root><kind>minor</kind><staff>1</staff></harmony><note color="#000000" default-x="113" default-y="-55">
     <pitch>
      <step>B</step>
      <octave>4</octave>
@@ -671,7 +671,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="151" default-y="-29">
+   <harmony><root><root-step>F</root-step><root-alter>1</root-alter></root><kind text="7">dominant</kind><staff>1</staff></harmony><note color="#000000" default-x="151" default-y="-29">
     <pitch>
      <step>G</step>
      <octave>5</octave>
@@ -719,7 +719,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="15" default-y="-32">
+   <harmony><root><root-step>B</root-step></root><kind text="m6">minor-sixth</kind><staff>1</staff></harmony><note color="#000000" default-x="15" default-y="-32">
     <pitch>
      <step>F</step>
      <alter>1</alter>
@@ -767,7 +767,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="108" default-y="-39">
+   <harmony><root><root-step>F</root-step><root-alter>1</root-alter></root><kind text="7">dominant</kind><staff>1</staff></harmony><note color="#000000" default-x="108" default-y="-39">
     <pitch>
      <step>E</step>
      <octave>5</octave>
@@ -815,7 +815,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="15" default-y="-42">
+   <harmony><root><root-step>B</root-step></root><kind text="7">dominant</kind><staff>1</staff></harmony><note color="#000000" default-x="15" default-y="-42">
     <pitch>
      <step>D</step>
      <alter>1</alter>
@@ -858,7 +858,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="71" default-y="-42">
+   <harmony><root><root-step>F</root-step><root-alter>1</root-alter></root><kind text="7">dominant</kind><staff>1</staff></harmony><note color="#000000" default-x="71" default-y="-42">
     <pitch>
      <step>E</step>
      <octave>5</octave>
@@ -899,7 +899,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="126" default-y="-45">
+   <harmony><root><root-step>B</root-step></root><kind text="7">dominant</kind><staff>1</staff></harmony><note color="#000000" default-x="126" default-y="-45">
     <pitch>
      <step>D</step>
      <alter>1</alter>
@@ -923,7 +923,7 @@
   </measure>
   
   <measure number="9" width="202">
-   <note default-x="15" default-y="-40">
+   <harmony><root><root-step>E</root-step></root><kind>minor</kind><staff>1</staff></harmony><note default-x="15" default-y="-40">
     <rest />
     <duration>128</duration>
     <instrument id="P1-I1" />
@@ -977,7 +977,7 @@
     <stem>down</stem>
     <staff>1</staff>
    </note>
-   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">1</words></direction-type></direction><note color="#000000" default-x="164" default-y="-35">
+   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">1</words></direction-type></direction><harmony><root><root-step>A</root-step></root><kind text="m6">minor-sixth</kind><staff>1</staff></harmony><note color="#000000" default-x="164" default-y="-35">
     <pitch>
      <step>F</step>
      <alter>1</alter>
@@ -993,7 +993,7 @@
   </measure>
   
   <measure number="10" width="186">
-   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">AH3</words></direction-type></direction><note color="#000000" default-x="15" default-y="-45">
+   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">AH3</words></direction-type></direction><harmony><root><root-step>A</root-step></root><kind text="°7">diminished</kind><staff>1</staff></harmony><note color="#000000" default-x="15" default-y="-45">
     <pitch>
      <step>D</step>
      <alter>1</alter>
@@ -1007,7 +1007,7 @@
     <stem>down</stem>
     <staff>1</staff>
    </note>
-   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">E0</words></direction-type></direction><note color="#000000" default-x="54" default-y="-40">
+   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">E0</words></direction-type></direction><harmony><root><root-step>B</root-step><root-alter>-1</root-alter></root><kind text="°7">diminished</kind><staff>1</staff></harmony><note color="#000000" default-x="54" default-y="-40">
     <pitch>
      <step>E</step>
      <octave>5</octave>
@@ -1019,7 +1019,7 @@
     <stem>down</stem>
     <staff>1</staff>
    </note>
-   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">A3</words></direction-type></direction><note color="#000000" default-x="92" default-y="-42">
+   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">A3</words></direction-type></direction><harmony><root><root-step>B</root-step></root><kind text="°7">diminished</kind><staff>1</staff></harmony><note color="#000000" default-x="92" default-y="-42">
     <pitch>
      <step>D</step>
      <octave>5</octave>
@@ -1073,7 +1073,7 @@
    <attributes>
     <staff-details number="1" print-object="yes" />
    </attributes>
-   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">2</words></direction-type></direction><note color="#000000" default-x="75" default-y="-49">
+   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">2</words></direction-type></direction><harmony><root><root-step>B</root-step><root-alter>-1</root-alter></root><kind text="°7">diminished</kind><staff>1</staff></harmony><note color="#000000" default-x="75" default-y="-49">
     <pitch>
      <step>C</step>
      <alter>1</alter>
@@ -1115,7 +1115,7 @@
     <stem>down</stem>
     <staff>1</staff>
    </note>
-   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">L2</words></direction-type></direction><note color="#000000" default-x="166" default-y="-49">
+   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">L2</words></direction-type></direction><harmony><root><root-step>A</root-step></root><kind text="°7">diminished</kind><staff>1</staff></harmony><note color="#000000" default-x="166" default-y="-49">
     <pitch>
      <step>C</step>
      <octave>5</octave>
@@ -1157,7 +1157,7 @@
   </measure>
   
   <measure number="12" width="196">
-   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">1</words></direction-type></direction><note color="#000000" default-x="15" default-y="-52">
+   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">1</words></direction-type></direction><harmony><root><root-step>E</root-step></root><kind>minor</kind><staff>1</staff></harmony><note color="#000000" default-x="15" default-y="-52">
     <pitch>
      <step>B</step>
      <octave>4</octave>
@@ -1183,7 +1183,7 @@
     <staff>1</staff>
     <beam number="1">continue</beam>
    </note>
-   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">AL2</words></direction-type></direction><note color="#000000" default-x="68" default-y="-52">
+   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">AL2</words></direction-type></direction><harmony><root><root-step>A</root-step></root><kind text="m6">minor-sixth</kind><staff>1</staff></harmony><note color="#000000" default-x="68" default-y="-52">
     <pitch>
      <step>C</step>
      <octave>5</octave>
@@ -1209,7 +1209,7 @@
     <staff>1</staff>
     <beam number="1">end</beam>
    </note>
-   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">A1</words></direction-type></direction><note color="#000000" default-x="122" default-y="-55">
+   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">A1</words></direction-type></direction><harmony><root><root-step>E</root-step></root><kind>minor</kind><staff>1</staff></harmony><note color="#000000" default-x="122" default-y="-55">
     <pitch>
      <step>B</step>
      <octave>4</octave>
@@ -1232,7 +1232,7 @@
   </measure>
   
   <measure number="13" width="181">
-   <note default-x="15">
+   <harmony><root><root-step>F</root-step><root-alter>1</root-alter></root><kind text="7">dominant</kind><staff>1</staff></harmony><note default-x="15">
     <rest />
     <duration>256</duration>
     <instrument id="P1-I1" />
@@ -1308,7 +1308,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="144" default-y="-45">
+   <harmony><root><root-step>B</root-step></root><kind text="7">dominant</kind><staff>1</staff></harmony><note color="#000000" default-x="144" default-y="-45">
     <pitch>
      <step>D</step>
      <alter>1</alter>
@@ -1325,7 +1325,7 @@
   </measure>
   
   <measure number="14" width="196">
-   <note default-x="15" default-y="-40">
+   <harmony><root><root-step>E</root-step></root><kind text="7">dominant</kind><staff>1</staff></harmony><note default-x="15" default-y="-40">
     <rest />
     <duration>128</duration>
     <instrument id="P1-I1" />
@@ -1408,7 +1408,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="159" default-y="-50">
+   <harmony><root><root-step>A</root-step></root><kind text="7">dominant</kind><staff>1</staff></harmony><note color="#000000" default-x="159" default-y="-50">
     <pitch>
      <step>C</step>
      <alter>1</alter>
@@ -1425,7 +1425,7 @@
   </measure>
   
   <measure number="15" width="208">
-   <note default-x="15" default-y="-40">
+   <harmony><root><root-step>D</root-step></root><kind text="7">dominant</kind><staff>1</staff></harmony><note default-x="15" default-y="-40">
     <rest />
     <duration>128</duration>
     <instrument id="P1-I1" />
@@ -1508,7 +1508,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="159" default-y="-55">
+   <harmony><root><root-step>G</root-step></root><kind>major</kind><staff>1</staff></harmony><note color="#000000" default-x="159" default-y="-55">
     <pitch>
      <step>B</step>
      <octave>4</octave>
@@ -1538,7 +1538,7 @@
    <attributes>
     <staff-details number="1" print-object="yes" />
    </attributes>
-   <note default-x="75">
+   <harmony><root><root-step>B</root-step></root><kind>major</kind><staff>1</staff></harmony><note default-x="75">
     <rest />
     <duration>128</duration>
     <instrument id="P1-I1" />
@@ -1615,7 +1615,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="190" default-y="-40">
+   <harmony><root><root-step>E</root-step></root><kind>minor</kind><staff>1</staff></harmony><note color="#000000" default-x="190" default-y="-40">
     <pitch>
      <step>E</step>
      <octave>5</octave>
@@ -1685,7 +1685,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="15" default-y="-52">
+   <harmony><root><root-step>E</root-step></root><kind text="m6">minor-sixth</kind><staff>1</staff></harmony><note color="#000000" default-x="15" default-y="-52">
     <pitch>
      <step>C</step>
      <alter>1</alter>
@@ -1721,7 +1721,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="73" default-y="-52">
+   <harmony><root><root-step>F</root-step><root-alter>1</root-alter></root><kind text="°7">diminished</kind><staff>1</staff></harmony><note color="#000000" default-x="73" default-y="-52">
     <pitch>
      <step>D</step>
      <alter>1</alter>
@@ -1757,7 +1757,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="131" default-y="-42">
+   <harmony><root><root-step>E</root-step></root><kind text="m6">minor-sixth</kind><staff>1</staff></harmony><note color="#000000" default-x="131" default-y="-42">
     <pitch>
      <step>E</step>
      <octave>5</octave>
@@ -1790,7 +1790,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="189" default-y="-42">
+   <harmony><root><root-step>F</root-step><root-alter>1</root-alter></root><kind text="°7">diminished</kind><staff>1</staff></harmony><note color="#000000" default-x="189" default-y="-42">
     <pitch>
      <step>F</step>
      <alter>1</alter>
@@ -1835,7 +1835,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="15" default-y="-39">
+   <harmony><root><root-step>E</root-step></root><kind>minor</kind><staff>1</staff></harmony><note color="#000000" default-x="15" default-y="-39">
     <pitch>
      <step>G</step>
      <octave>5</octave>
@@ -1868,7 +1868,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="72" default-y="-39">
+   <harmony><root><root-step>E</root-step></root><kind text="m6">minor-sixth</kind><staff>1</staff></harmony><note color="#000000" default-x="72" default-y="-39">
     <pitch>
      <step>E</step>
      <octave>5</octave>
@@ -1901,7 +1901,7 @@
     <voice>1</voice>
     <staff>1</staff>
    </direction>
-   <note color="#000000" default-x="130" default-y="-45">
+   <harmony><root><root-step>B</root-step></root><kind>major</kind><staff>1</staff></harmony><note color="#000000" default-x="130" default-y="-45">
     <pitch>
      <step>D</step>
      <alter>1</alter>
@@ -1957,7 +1957,7 @@
   </measure>
   
   <measure number="19" width="247">
-   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">2</words></direction-type></direction><note color="#000000" default-x="15" default-y="-52">
+   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">2</words></direction-type></direction><harmony><root><root-step>E</root-step></root><kind text="m6">minor-sixth</kind><staff>1</staff></harmony><note color="#000000" default-x="15" default-y="-52">
     <pitch>
      <step>C</step>
      <alter>1</alter>
@@ -1986,7 +1986,7 @@
     <staff>1</staff>
     <beam number="1">continue</beam>
    </note>
-   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">H3</words></direction-type></direction><note color="#000000" default-x="73" default-y="-52">
+   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">H3</words></direction-type></direction><harmony><root><root-step>F</root-step><root-alter>1</root-alter></root><kind text="°7">diminished</kind><staff>1</staff></harmony><note color="#000000" default-x="73" default-y="-52">
     <pitch>
      <step>D</step>
      <alter>1</alter>
@@ -2015,7 +2015,7 @@
     <staff>1</staff>
     <beam number="1">end</beam>
    </note>
-   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">E0</words></direction-type></direction><note color="#000000" default-x="131" default-y="-42">
+   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">E0</words></direction-type></direction><harmony><root><root-step>E</root-step></root><kind text="m6">minor-sixth</kind><staff>1</staff></harmony><note color="#000000" default-x="131" default-y="-42">
     <pitch>
      <step>E</step>
      <octave>5</octave>
@@ -2041,7 +2041,7 @@
     <staff>1</staff>
     <beam number="1">continue</beam>
    </note>
-   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">1</words></direction-type></direction><note color="#000000" default-x="189" default-y="-42">
+   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">1</words></direction-type></direction><harmony><root><root-step>F</root-step><root-alter>1</root-alter></root><kind text="°7">diminished</kind><staff>1</staff></harmony><note color="#000000" default-x="189" default-y="-42">
     <pitch>
      <step>F</step>
      <alter>1</alter>
@@ -2084,7 +2084,7 @@
    <attributes>
     <staff-details number="1" print-object="yes" />
    </attributes>
-   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">L2</words></direction-type></direction><note color="#000000" default-x="75" default-y="-39">
+   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">L2</words></direction-type></direction><harmony><root><root-step>E</root-step></root><kind>minor</kind><staff>1</staff></harmony><note color="#000000" default-x="75" default-y="-39">
     <pitch>
      <step>G</step>
      <octave>5</octave>
@@ -2110,7 +2110,7 @@
     <staff>1</staff>
     <beam number="1">continue</beam>
    </note>
-   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">0</words></direction-type></direction><note color="#000000" default-x="131" default-y="-39">
+   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">0</words></direction-type></direction><harmony><root><root-step>E</root-step></root><kind text="m6">minor-sixth</kind><staff>1</staff></harmony><note color="#000000" default-x="131" default-y="-39">
     <pitch>
      <step>E</step>
      <octave>5</octave>
@@ -2136,7 +2136,7 @@
     <staff>1</staff>
     <beam number="1">end</beam>
    </note>
-   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">4</words></direction-type></direction><note color="#000000" default-x="188" default-y="-20">
+   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">4</words></direction-type></direction><harmony><root><root-step>B</root-step></root><kind>major</kind><staff>1</staff></harmony><note color="#000000" default-x="188" default-y="-20">
     <pitch>
      <step>B</step>
      <octave>5</octave>
@@ -2228,7 +2228,7 @@
   </measure>
   
   <measure number="21" width="370">
-   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">2</words></direction-type></direction><note color="#000000" default-x="15" default-y="-49">
+   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">2</words></direction-type></direction><harmony><root><root-step>E</root-step></root><kind text="°7">diminished</kind><staff>1</staff></harmony><note color="#000000" default-x="15" default-y="-49">
     <pitch>
      <step>C</step>
      <alter>1</alter>
@@ -2289,7 +2289,7 @@
     <beam number="1">end</beam>
     <beam number="2">end</beam>
    </note>
-   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">H3</words></direction-type></direction><note color="#000000" default-x="109" default-y="-42">
+   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">H3</words></direction-type></direction><harmony><root><root-step>F</root-step><root-alter>1</root-alter></root><kind text="°7">diminished</kind><staff>1</staff></harmony><note color="#000000" default-x="109" default-y="-42">
     <pitch>
      <step>D</step>
      <alter>1</alter>
@@ -2350,7 +2350,7 @@
     <beam number="1">end</beam>
     <beam number="2">end</beam>
    </note>
-   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">E0</words></direction-type></direction><note color="#000000" default-x="196" default-y="-39">
+   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">E0</words></direction-type></direction><harmony><root><root-step>G</root-step></root><kind text="°7">diminished</kind><staff>1</staff></harmony><note color="#000000" default-x="196" default-y="-39">
     <pitch>
      <step>E</step>
      <octave>5</octave>
@@ -2406,7 +2406,7 @@
     <beam number="1">end</beam>
     <beam number="2">end</beam>
    </note>
-   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">1</words></direction-type></direction><note color="#000000" default-x="283" default-y="-32">
+   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">1</words></direction-type></direction><harmony><root><root-step>B</root-step></root><kind>major</kind><staff>1</staff></harmony><note color="#000000" default-x="283" default-y="-32">
     <pitch>
      <step>F</step>
      <alter>1</alter>
@@ -2469,7 +2469,7 @@
   </measure>
   
   <measure number="22" width="338">
-   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">L2</words></direction-type></direction><note color="#000000" default-x="15" default-y="-29">
+   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">L2</words></direction-type></direction><harmony><root><root-step>E</root-step></root><kind>minor</kind><staff>1</staff></harmony><note color="#000000" default-x="15" default-y="-29">
     <pitch>
      <step>G</step>
      <octave>5</octave>
@@ -2525,7 +2525,7 @@
     <beam number="1">end</beam>
     <beam number="2">end</beam>
    </note>
-   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">0</words></direction-type></direction><note color="#000000" default-x="101" default-y="-39">
+   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">0</words></direction-type></direction><harmony><root><root-step>E</root-step></root><kind text="m6">minor-sixth</kind><staff>1</staff></harmony><note color="#000000" default-x="101" default-y="-39">
     <pitch>
      <step>E</step>
      <octave>5</octave>
@@ -2581,7 +2581,7 @@
     <beam number="1">end</beam>
     <beam number="2">end</beam>
    </note>
-   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">AH3</words></direction-type></direction><note color="#000000" default-x="195" default-y="-45">
+   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">AH3</words></direction-type></direction><harmony><root><root-step>B</root-step></root><kind>major</kind><staff>1</staff></harmony><note color="#000000" default-x="195" default-y="-45">
     <pitch>
      <step>D</step>
      <alter>1</alter>
@@ -2679,7 +2679,7 @@
    <attributes>
     <staff-details number="1" print-object="yes" />
    </attributes>
-   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">2</words></direction-type></direction><note color="#000000" default-x="75" default-y="-49">
+   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">2</words></direction-type></direction><harmony><root><root-step>E</root-step></root><kind text="°7">diminished</kind><staff>1</staff></harmony><note color="#000000" default-x="75" default-y="-49">
     <pitch>
      <step>C</step>
      <alter>1</alter>
@@ -2740,7 +2740,7 @@
     <beam number="1">end</beam>
     <beam number="2">end</beam>
    </note>
-   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">H3</words></direction-type></direction><note color="#000000" default-x="203" default-y="-42">
+   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">H3</words></direction-type></direction><harmony><root><root-step>F</root-step><root-alter>1</root-alter></root><kind text="°7">diminished</kind><staff>1</staff></harmony><note color="#000000" default-x="203" default-y="-42">
     <pitch>
      <step>D</step>
      <alter>1</alter>
@@ -2801,7 +2801,7 @@
     <beam number="1">end</beam>
     <beam number="2">end</beam>
    </note>
-   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">E0</words></direction-type></direction><note color="#000000" default-x="331" default-y="-39">
+   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">E0</words></direction-type></direction><harmony><root><root-step>G</root-step></root><kind text="°7">diminished</kind><staff>1</staff></harmony><note color="#000000" default-x="331" default-y="-39">
     <pitch>
      <step>E</step>
      <octave>5</octave>
@@ -2857,7 +2857,7 @@
     <beam number="1">end</beam>
     <beam number="2">end</beam>
    </note>
-   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">1</words></direction-type></direction><note color="#000000" default-x="458" default-y="-32">
+   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">1</words></direction-type></direction><harmony><root><root-step>B</root-step></root><kind>major</kind><staff>1</staff></harmony><note color="#000000" default-x="458" default-y="-32">
     <pitch>
      <step>F</step>
      <alter>1</alter>
@@ -2920,7 +2920,7 @@
   </measure>
   
   <measure number="24" width="453">
-   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">L2</words></direction-type></direction><note color="#000000" default-x="15" default-y="-29">
+   <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">L2</words></direction-type></direction><harmony><root><root-step>E</root-step></root><kind>minor</kind><staff>1</staff></harmony><note color="#000000" default-x="15" default-y="-29">
     <pitch>
      <step>G</step>
      <octave>5</octave>

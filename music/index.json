@@ -1077,7 +1077,7 @@
     "key": "G",
     "timeSignature": "4/4",
     "tempo": null,
-    "hasChords": false,
+    "hasChords": true,
     "videoLessonUrl": "https://fiddlehed.com/dance-of-the-sugar-plum-fairy/",
     "genre": "holiday,merry_fiddlemas",
     "difficulty": "",
