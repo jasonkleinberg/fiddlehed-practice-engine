@@ -18,7 +18,7 @@
   // ---- Config -------------------------------------------------------------
   // Version: bump on EVERY user-visible change and tell Jason the number in
   // chat — it's how he verifies a hard-refresh actually took.
-  const APP_VERSION = "1.45"; // v1.45: spacebar play/pause works after using the tune dropdown or any slider (was ignored while they held focus). v1.44: "Send Jason feedback" mailto in the app (subject "Practice Engine"; body pre-filled with tune, version, device). v1.43: v1.43: "Demo" toggle opens Jason's Vimeo demo in place (lazy-loaded; pauses playback). v1.42: v1.42: count-in is TWO bars (Jason: one bar "sneaks up on you", esp. waltzes, jigs, pickups), accent on each bar's 1. v1.41: count-in (one bar of clicks, pickup-aware; 4 in 4/4, 3 in waltzes, 2 in jigs) + removed "three layers" footer text. Prev 1.40: // single-tune mode for lesson pages (?solo=1&tune=<slug>, optional &full=<fiddlehed.com URL>) + iPhone/iPad "turn off Silent Mode" banner (as in MetroDrone)
+  const APP_VERSION = "1.46"; // v1.46: Merry FiddleMas holiday tunes — dropdown groups by a record's optional "group" name (else "Module N"); labels skip the lesson number when a tune has none. v1.45: spacebar play/pause works after using the tune dropdown or any slider (was ignored while they held focus). v1.44: "Send Jason feedback" mailto in the app (subject "Practice Engine"; body pre-filled with tune, version, device). v1.43: v1.43: "Demo" toggle opens Jason's Vimeo demo in place (lazy-loaded; pauses playback). v1.42: v1.42: count-in is TWO bars (Jason: one bar "sneaks up on you", esp. waltzes, jigs, pickups), accent on each bar's 1. v1.41: count-in (one bar of clicks, pickup-aware; 4 in 4/4, 3 in waltzes, 2 in jigs) + removed "three layers" footer text. Prev 1.40: // single-tune mode for lesson pages (?solo=1&tune=<slug>, optional &full=<fiddlehed.com URL>) + iPhone/iPad "turn off Silent Mode" banner (as in MetroDrone)
   // CACHE-BUSTER (v1.9): tune XMLs and index.json load via fetch(), which
   // Safari caches independently of the page — a hard-refresh renews the app
   // but can keep serving STALE TUNE FILES (bit Jason on 7/15: fixed
@@ -1770,7 +1770,8 @@
     a.module - b.module ||
     lessonSortKey(a.lesson_id).localeCompare(lessonSortKey(b.lesson_id));
 
-  const tuneLabel = (r) => `${r.lesson_id} · ${r.title} (${r.key})`;
+  const tuneLabel = (r) =>
+    r.lesson_id ? `${r.lesson_id} · ${r.title} (${r.key})` : `${r.title} (${r.key})`;
 
   // v1.25 SEARCH FIX. Until now the search box FILTERED the dropdown. When the
   // loaded tune was filtered out, the dropdown silently showed the first match
@@ -1786,7 +1787,7 @@
     for (const r of engine.tunes) {
       if (r.module !== groupModule) {
         group = document.createElement("optgroup");
-        group.label = `Module ${r.module}`;
+        group.label = r.group || `Module ${r.module}`;
         els.tuneSelect.appendChild(group);
         groupModule = r.module;
       }
