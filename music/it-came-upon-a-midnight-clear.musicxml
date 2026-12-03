@@ -1926,21 +1926,5 @@ fiddle students by FiddleHed </creator>
    </barline>
   </measure>
   
-  <measure number="19" width="72">
-   <note default-x="15">
-    <rest />
-    <duration>128</duration>
-    <instrument id="P1-I1" />
-    <voice>1</voice>
-    <type>eighth</type>
-    <staff>1</staff>
-    <notations>
-     <slur color="#000000" type="stop" orientation="over" />
-    </notations>
-   </note>
-   <barline>
-    <bar-style>light-heavy</bar-style>
-   </barline>
-  </measure>
- </part>
+  </part>
 </score-partwise>

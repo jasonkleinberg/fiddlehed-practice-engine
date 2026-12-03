@@ -111,13 +111,6 @@
     </clef>
     <staff-details number="1" print-object="yes" />
    </attributes>
-   <direction>
-    <direction-type>
-     <rehearsal default-x="91" font-family="Plantin MT Std" font-style="normal" font-size="19.9975" font-weight="bold" color="#000000" enclosure="square">A</rehearsal>
-    </direction-type>
-    <voice>1</voice>
-    <staff>1</staff>
-   </direction>
    <harmony color="#000000" default-y="30">
     <root>
      <root-step>D</root-step>
@@ -698,13 +691,6 @@
    <attributes>
     <staff-details number="1" print-object="yes" />
    </attributes>
-   <direction>
-    <direction-type>
-     <rehearsal default-x="64" font-family="Plantin MT Std" font-style="normal" font-size="19.9975" font-weight="bold" color="#000000" enclosure="square">B</rehearsal>
-    </direction-type>
-    <voice>1</voice>
-    <staff>1</staff>
-   </direction>
    <harmony color="#000000" default-y="30">
     <root>
      <root-step>A</root-step>

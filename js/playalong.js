@@ -18,7 +18,7 @@
   // ---- Config -------------------------------------------------------------
   // Version: bump on EVERY user-visible change and tell Jason the number in
   // chat — it's how he verifies a hard-refresh actually took.
-  const APP_VERSION = "1.47"; // v1.47: Sugar Plum Fairy gets chords (from the Ethan Hein guitar chart). v1.46: Merry FiddleMas holiday tunes — dropdown groups by a record's optional "group" name (else "Module N"); labels skip the lesson number when a tune has none. v1.45: spacebar play/pause works after using the tune dropdown or any slider (was ignored while they held focus). v1.44: "Send Jason feedback" mailto in the app (subject "Practice Engine"; body pre-filled with tune, version, device). v1.43: v1.43: "Demo" toggle opens Jason's Vimeo demo in place (lazy-loaded; pauses playback). v1.42: v1.42: count-in is TWO bars (Jason: one bar "sneaks up on you", esp. waltzes, jigs, pickups), accent on each bar's 1. v1.41: count-in (one bar of clicks, pickup-aware; 4 in 4/4, 3 in waltzes, 2 in jigs) + removed "three layers" footer text. Prev 1.40: // single-tune mode for lesson pages (?solo=1&tune=<slug>, optional &full=<fiddlehed.com URL>) + iPhone/iPad "turn off Silent Mode" banner (as in MetroDrone)
+  const APP_VERSION = "1.48"; // v1.48: Full loop no longer clips a final bar that is already short by the pickup (Hanukkah, O Christmas Tree); per-tune "noPickup" index flag for tunes that open with rests but have no pickup (Sugar Plum). v1.47: Sugar Plum Fairy gets chords (from the Ethan Hein guitar chart). v1.46: Merry FiddleMas holiday tunes — dropdown groups by a record's optional "group" name (else "Module N"); labels skip the lesson number when a tune has none. v1.45: spacebar play/pause works after using the tune dropdown or any slider (was ignored while they held focus). v1.44: "Send Jason feedback" mailto in the app (subject "Practice Engine"; body pre-filled with tune, version, device). v1.43: v1.43: "Demo" toggle opens Jason's Vimeo demo in place (lazy-loaded; pauses playback). v1.42: v1.42: count-in is TWO bars (Jason: one bar "sneaks up on you", esp. waltzes, jigs, pickups), accent on each bar's 1. v1.41: count-in (one bar of clicks, pickup-aware; 4 in 4/4, 3 in waltzes, 2 in jigs) + removed "three layers" footer text. Prev 1.40: // single-tune mode for lesson pages (?solo=1&tune=<slug>, optional &full=<fiddlehed.com URL>) + iPhone/iPad "turn off Silent Mode" banner (as in MetroDrone)
   // CACHE-BUSTER (v1.9): tune XMLs and index.json load via fetch(), which
   // Safari caches independently of the page — a hard-refresh renews the app
   // but can keep serving STALE TUNE FILES (bit Jason on 7/15: fixed
@@ -313,7 +313,7 @@
     return { order, sections };
   }
 
-  function parseMusicXML(xmlText) {
+  function parseMusicXML(xmlText, opts = {}) {
     const doc = new DOMParser().parseFromString(xmlText, "application/xml");
     if (doc.querySelector("parsererror")) throw new Error("Bad MusicXML");
 
@@ -325,6 +325,7 @@
     let beatsPerBar = 4, beatType = 4;
     let cursor = 0;             // global position in ticks
     let firstMeasureTicks = null; // duration of measure 1 (pickup detection)
+    let lastMeasureTicks = 0;     // duration of the final played bar (v1.48)
     let lastRepeatEndIdx = -1;    // playInstances index of the last :| bar
     let lastRepeatEndTick = 0;
     let lastNoteOnset = 0;      // onset of the previous (non-chord) note
@@ -410,6 +411,7 @@
       // otherwise the next measure starts early (kesh-jig__17.09 bar 11 bug).
       cursor = Math.max(cursor, measureMax);
       if (firstMeasureTicks === null) firstMeasureTicks = cursor - measureStart;
+      lastMeasureTicks = cursor - measureStart;
       if (lastRepeatEndIdx === playInstances.length - 1) lastRepeatEndTick = cursor;
     }
 
@@ -467,7 +469,11 @@
     // bars: loop the FULL length (no overlap trick) and let the A section
     // start on its pickup instead of clipping it to the first downbeat.
     let pickupInRepeat = false;
-    if (firstMeasureTicks && firstMeasureTicks < barTicks) {
+    // v1.48: index.json "noPickup": true — the tune opens with written rests
+    // that are NOT a pickup (Sugar Plum). Play it exactly as written.
+    if (opts.noPickup) {
+      // no pickup: loop the whole written timeline, rests included
+    } else if (firstMeasureTicks && firstMeasureTicks < barTicks) {
       pickupBeats = firstMeasureTicks / tpb;            // explicit
       bodyStartBeats = pickupBeats;
       const m0 = measures[playOrder[0]];
@@ -508,9 +514,15 @@
       // already lives inside the repeat (then the timeline is whole bars).
       // A written-out final bar AFTER the last :| (Peacock Rag's closing
       // D) is an ending, not part of the form — the loop stops at the :|.
+      // v1.48: if the final bar is already short (the engraver gave the
+      // pickup's time back there — Hanukkah, O Christmas Tree), the
+      // timeline is whole bars: loop the full length, or the overlap trick
+      // clips the last note/rest a second time.
       loopBeats: pickupInRepeat
         ? (lastRepeatEndTick > 0 ? lastRepeatEndTick / tpb : totalBeats)
-        : totalBeats - pickupBeats,
+        : (pickupBeats > 0 && lastMeasureTicks > 0 && lastMeasureTicks < barTicks - 1e-6)
+          ? totalBeats
+          : totalBeats - pickupBeats,
       playInstances: playInstances.map((p) => ({
         measureIdx: p.measureIdx,
         startBeat: p.startTick / tpb,
@@ -1878,7 +1890,7 @@
     try {
       const xml = await (await fetch(bust("music/" + rec.file))).text();
       if (token !== loadToken) return;   // a newer load superseded this one
-      engine.score = parseMusicXML(xml);
+      engine.score = parseMusicXML(xml, { noPickup: !!rec.noPickup });
       engine.current = rec;
 
       // Display title: just tune + key. Lesson IDs stay in the dropdown;

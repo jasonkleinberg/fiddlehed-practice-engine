@@ -1081,7 +1081,8 @@
     "videoLessonUrl": "https://fiddlehed.com/dance-of-the-sugar-plum-fairy/",
     "genre": "holiday,merry_fiddlemas",
     "difficulty": "",
-    "status": "playable"
+    "status": "playable",
+    "noPickup": true
   },
   {
     "file": "dargason.musicxml",

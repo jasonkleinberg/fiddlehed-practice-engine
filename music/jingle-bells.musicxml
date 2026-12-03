@@ -376,13 +376,6 @@
     <stem>up</stem>
     <staff>1</staff>
    </note>
-   <direction>
-    <direction-type>
-     <words default-x="53" default-y="15" justify="left" valign="middle" font-family="Quicksand" font-style="normal" font-size="6.9759" font-weight="bold">AL</words>
-    </direction-type>
-    <voice>1</voice>
-    <staff>1</staff>
-   </direction>
    <direction placement="above"><direction-type><words font-family="Quicksand" font-weight="bold" font-size="7" justify="left" valign="middle" font-style="normal">AL2</words></direction-type></direction><note color="#6F2D1D" default-x="49" default-y="-50">
     <pitch>
      <step>C</step>

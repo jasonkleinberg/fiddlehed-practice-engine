@@ -2139,9 +2139,6 @@
      <slur color="#000000" type="stop" orientation="under" />
     </notations>
    </note>
-   <barline>
-    <bar-style>light-heavy</bar-style>
-   </barline>
-  </measure>
+   <barline location="right"><bar-style>light-heavy</bar-style><repeat direction="backward" /></barline></measure>
  </part>
 </score-partwise>
